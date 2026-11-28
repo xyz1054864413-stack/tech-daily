@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fcfaf4">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="科技简报">
+<title>2026年11月29日（周六） · 科技新闻简报</title>
+<style>
+:root{
+  --ink:#1b1a17; --paper:#fcfaf4; --muted:#6f675b; --accent:#a8362a;
+  --hair:#ddd5c5; --page:#e8e2d5;
+}
+*{box-sizing:border-box}
+html{background:var(--page);-webkit-text-size-adjust:100%}
+body{
+  margin:0 auto; padding:56px 72px 96px; width:min(780px,94vw);
+  background:var(--paper); color:var(--ink);
+  font:19px/1.95 "Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC",serif;
+  box-shadow:0 1px 40px rgba(70,58,38,.12);
+}
+a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(168,54,42,.28)}
+a:hover{border-bottom-color:var(--accent)}
+.masthead{text-align:center;padding:0 0 14px;border-bottom:3px double var(--ink)}
+.masthead h1{font:700 clamp(34px,5.2vw,50px)/1.12 "Songti SC",serif;letter-spacing:.10em;margin:0 0 12px}
+.meta{
+  display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  font:11.5px/1 "PingFang SC","Hiragino Sans GB",sans-serif;
+  letter-spacing:.22em;color:var(--muted);
+}
+.dek{
+  font-size:17px;color:#4c463c;border-left:3px solid var(--accent);
+  padding:2px 0 2px 15px;margin:30px 0 44px;line-height:1.85;
+}
+h2{
+  font:700 12.5px/1 "PingFang SC","Hiragino Sans GB",sans-serif;
+  letter-spacing:.30em;color:var(--accent);
+  margin:56px 0 20px;padding-top:16px;border-top:1px solid var(--hair);
+}
+article h3{font:700 23px/1.55 "Songti SC",serif;margin:30px 0 10px}
+article p{margin:0 0 16px}
+.src{
+  display:block;font:12.5px/1.7 "PingFang SC","Hiragino Sans GB",sans-serif;
+  color:var(--muted);margin:-6px 0 14px;
+}
+.src a{color:var(--muted);border-bottom-color:rgba(111,103,91,.35);margin-right:12px}
+ul,ol{padding-left:1.35em;margin:0 0 18px}
+li{margin:.5em 0}
+li::marker{color:var(--accent)}
+blockquote{
+  margin:18px 0;padding:12px 18px;background:#f4efe3;border-left:3px solid var(--hair);
+  color:#4c463c;font-size:17px;
+}
+.takeaway{
+  margin:18px 0 0;padding:22px 24px;background:#f4efe3;
+  border-left:3px solid var(--accent);
+  font:700 20px/1.75 "Songti SC",serif;
+}
+footer{
+  margin-top:56px;padding-top:16px;border-top:1px solid var(--hair);
+  font:12px/1.8 "PingFang SC",sans-serif;color:var(--muted);text-align:center;
+}
+.dlbar{margin:26px 0 6px;text-align:center}
+.dlbtn{
+  display:inline-block;padding:17px 38px;border-radius:12px;background:var(--accent);
+  color:#fff !important;border:none;text-decoration:none;
+  font:700 18px/1 "PingFang SC","Hiragino Sans GB",sans-serif;letter-spacing:.04em;
+  box-shadow:0 5px 16px rgba(168,54,42,.25);
+}
+.dlbtn:active{transform:translateY(1px)}
+.dlhint{margin-top:11px;font:12.5px/1.7 "PingFang SC",sans-serif;color:var(--muted)}
+
+/* 目录页 */
+.index .lead{text-align:center;font-size:16px;color:var(--muted);margin:26px 0 44px}
+.issue{display:block;color:inherit;text-decoration:none;border:none;
+  border-top:1px solid var(--hair);padding:26px 0 10px}
+.issue:hover h2{color:var(--accent)}
+.issue:first-of-type{border-top:none}
+.issue .date{font:700 12px/1 "PingFang SC",sans-serif;letter-spacing:.24em;color:var(--accent)}
+.issue h2{border:none;padding:0;margin:10px 0 8px;letter-spacing:0;
+  font:700 24px/1.5 "Songti SC",serif;color:var(--ink)}
+
+.issue p{margin:0 0 12px;color:#4c463c;font-size:16.5px;line-height:1.85}
+.issue .go{font:12px/1 "PingFang SC",sans-serif;letter-spacing:.16em;color:var(--muted)}
+@media (max-width:700px){
+  html{font-size:16px}
+  body{padding:26px 18px 56px;width:100%;font-size:17px;line-height:1.85}
+  .masthead h1{font-size:clamp(26px,7.6vw,34px);letter-spacing:.06em;margin-bottom:10px}
+  .meta{font-size:10px;letter-spacing:.12em}
+  .lead,.index .lead{font-size:13px;margin:16px 0 24px;line-height:1.7}
+  .issue{padding:16px 0 4px}
+  .issue .date{font-size:10.5px;letter-spacing:.16em}
+  .issue h2{font-size:18px;line-height:1.5;margin:6px 0 6px}
+  .issue p{font-size:13.5px;line-height:1.72;margin:0 0 6px;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .issue .go{font-size:10.5px;letter-spacing:.1em}
+  h2{font-size:11px;margin:38px 0 14px;padding-top:12px}
+  article h3{font-size:19px;line-height:1.5;margin:24px 0 8px}
+  .src{font-size:11px;line-height:1.6}
+  article p{margin:0 0 13px}
+  ul,ol{padding-left:1.1em}
+  .takeaway{font-size:16.5px;line-height:1.7;padding:16px 16px}
+  footer{margin-top:40px;font-size:11px}
+}
+@page{size:A4;margin:16mm 14mm}
+@media print{
+  .dlbar{display:none}
+  html{background:#fff}
+  body{width:auto;box-shadow:none;padding:0}
+  a{color:inherit;border:none}
+  h2,h3{break-after:avoid}
+}
+</style>
+</head>
+<body>
+<header class="masthead">
+  <h1>科技新闻简报</h1>
+  <div class="meta"><span>2026年11月29日（周六）</span><span>11/28 上午 – 11/29 上午（JST）</span></div>
+</header>
+<div class="dlbar"><a class="dlbtn" href="2026-11-29.pdf" download>⬇ 保存这一期（PDF）</a><div class="dlhint">点一下就能存到手机或电脑，不用注册、不用装 App</div></div>
+<h2>一、重大新闻</h2><article class="item"><h3>1. 野村：辉达 Rubin 量产进度不如预期，2026 年供货下修 19%</h3><p>野村证券最新报告指出，辉达次世代 AI 晶片 Rubin 量产进度落后，部分原订 2026 年底交付的机柜已延至 2027 年初。2026 年 Rubin 与 Rubin Ultra 供给预测由约 202 万颗下修 19% 至 163 万颗，NVL72 机柜出货也由 6.2 万座降至 6 万座，主因记忆体与关键零组件吃紧。</p><p class="src">来源：<a href="https://finance.technews.tw/2026/11/28/rubin-mass-production-progress-falls-short-of-expectations/">finance.technews.tw</a></p></article><article class="item"><h3>2. 川普称亲自说服辉达董事会：「我达成了协议」</h3><p>黄仁勋辞去执行长 11 天后复职，川普向媒体表示是他打电话说服辉达董事会，「我达成了协议」。这场硅谷罕见的人事逆转，最后由白宫出面收尾，也让人重新审视企业与政府之间的界线。</p><p class="src">来源：<a href="https://finance.technews.tw/2026/11/28/jensen-huang-nvidia-return-trump-behind-scenes-key-figure-board-nod/">finance.technews.tw</a></p></article><article class="item"><h3>3. 中企拿辉达 GB300 机柜抵押借钱，机房与 Megaspeed 有关</h3><p>彭博报道，一家中国企业把一组搭载 72 颗受出口管制 Blackwell Ultra GPU 的 GB300 NVL72 机柜，作为人民币 9,600 万元（约 1,400 万美元）银行贷款的抵押品；该机柜由台湾技嘉生产，目前位于上海一处与 Megaspeed 相关的资料中心。算力本身成了一种「抵押资产」。</p><p class="src">来源：<a href="https://finance.technews.tw/2026/11/28/chinese-enterprises-use-nvidia-gb300-racks-as-collateral-for-loans/">finance.technews.tw</a></p></article><article class="item"><h3>4. 史丹佛「磷化铌奈米带」：越细反而越导电，挑战铜导线极限</h3><p>史丹佛团队在《Nature》发表成果：以磷化铌制成的超细奈米带，宽度缩到奈米级时电阻率反而低于同截面的铜，颠覆「金属线越细越难导电」的常识，为先进制程的晶片互连提供新方向。</p><p class="src">来源：<a href="https://technews.tw/2026/11/28/unique-new-materials-redefining-future-chips/">technews.tw</a></p></article><article class="item"><h3>5. 稳定调节性 T 细胞，可逆转免疫疗法引发的发炎反应</h3><p>匹兹堡大学团队发现，癌症免疫疗法的严重副作用，关键在一群失去稳定性的免疫细胞；若能稳定调节性 T 细胞，就有机会逆转免疫系统攻击健康组织的发炎反应，论文已刊登于《Cell》。</p><p class="src">来源：<a href="https://technews.tw/2026/11/29/cancer-immunotherapy-has-a-dangerous-side-effect-scientists-may-have-found-a-way-to-stop-it/">technews.tw</a></p></article><h2>二、行业动态</h2><ul><li><strong>天文</strong>：夏威夷大学团队提出以「水分子兆级微波雷射」筛选出 21 个潜在星系，为事件视界望远镜寻找下一个黑洞阴影观测目标。<a href="https://technews.tw/2026/11/29/water-megamasers-advance-black-hole-shadow-imaging-research/">technews.tw</a></li><li><strong>AI 产品</strong>：研究指出聊天机器人的「同理心」多为开发者刻意设计，而非模型自然涌现的天性。<a href="https://technews.tw/2026/11/28/ai-empathy-not-innate-research-chatbot-compassion-deliberate-design/">technews.tw</a></li><li><strong>市场观点</strong>：中信投顾认为黄仁勋复职不代表 AI 动能全面复苏，2027 年将面临投资、融资、成长「三降档」。<a href="https://finance.technews.tw/2026/11/28/jensen-huang-11-day-return-what-changed-one-person-rule-ends-2027-ai-slowdown-experts-3-concerns/">finance.technews.tw</a></li><li><strong>公司治理</strong>：辉达 11 天内「一人去职、一人复职」，暴露董事会对单一创办人的高度依赖。<a href="https://finance.technews.tw/2026/11/28/jensen-huang-11-day-return-what-changed-one-person-rule-ends-2027-ai-slowdown-experts-3-concerns/">finance.technews.tw</a></li></ul><h2>三、你可能感兴趣的</h2><ol><li><strong>水分子当「灯塔」</strong>：宇宙中的水微波雷射能标出正对地球的星系盘，帮望远镜省下大量搜寻时间。<a href="https://technews.tw/2026/11/29/water-megamasers-advance-black-hole-shadow-imaging-research/">technews.tw</a></li><li><strong>AI 的温柔是设计出来的</strong>：理解这一点，就知道为什么换个提示词它可能立刻变冷。<a href="https://technews.tw/2026/11/28/ai-empathy-not-innate-research-chatbot-compassion-deliberate-design/">technews.tw</a></li><li><strong>越细越导电</strong>：如果磷化铌能进入量产，铜互连的物理极限就有解了。<a href="https://technews.tw/2026/11/28/unique-new-materials-redefining-future-chips/">technews.tw</a></li><li><strong>免疫疗法的双面刃</strong>：救命的疗法也可能攻击自己，这项研究给了一个「调节开关」。<a href="https://technews.tw/2026/11/29/cancer-immunotherapy-has-a-dangerous-side-effect-scientists-may-have-found-a-way-to-stop-it/">technews.tw</a></li><li><strong>算力可以抵押</strong>：GB300 机柜成为贷款担保品，说明在某些市场，GPU 已经具备「资产」属性。<a href="https://finance.technews.tw/2026/11/28/chinese-enterprises-use-nvidia-gb300-racks-as-collateral-for-loans/">finance.technews.tw</a></li></ol><h2>今日看点</h2><p class="takeaway"><strong>黄仁勋回来了，但 Rubin 的货没回来：野村把 2026 年供给砍了 19%，卡点在记忆体与封装。</strong> 这说明辉达当前最大的风险不是「谁当 CEO」，而是「造不造得出来」——而中企拿 GPU 机柜抵押贷款，则让算力正式变成一种金融资产。</p>
+<footer>DeepSeek Harness · 每日 08:30 自动生成</footer>
+</body>
+</html>
