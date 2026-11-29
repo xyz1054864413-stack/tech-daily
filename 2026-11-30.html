@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fcfaf4">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="科技简报">
+<title>2026年11月30日（周日） · 科技新闻简报</title>
+<style>
+:root{
+  --ink:#1b1a17; --paper:#fcfaf4; --muted:#6f675b; --accent:#a8362a;
+  --hair:#ddd5c5; --page:#e8e2d5;
+}
+*{box-sizing:border-box}
+html{background:var(--page);-webkit-text-size-adjust:100%}
+body{
+  margin:0 auto; padding:56px 72px 96px; width:min(780px,94vw);
+  background:var(--paper); color:var(--ink);
+  font:19px/1.95 "Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC",serif;
+  box-shadow:0 1px 40px rgba(70,58,38,.12);
+}
+a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(168,54,42,.28)}
+a:hover{border-bottom-color:var(--accent)}
+.masthead{text-align:center;padding:0 0 14px;border-bottom:3px double var(--ink)}
+.masthead h1{font:700 clamp(34px,5.2vw,50px)/1.12 "Songti SC",serif;letter-spacing:.10em;margin:0 0 12px}
+.meta{
+  display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  font:11.5px/1 "PingFang SC","Hiragino Sans GB",sans-serif;
+  letter-spacing:.22em;color:var(--muted);
+}
+.dek{
+  font-size:17px;color:#4c463c;border-left:3px solid var(--accent);
+  padding:2px 0 2px 15px;margin:30px 0 44px;line-height:1.85;
+}
+h2{
+  font:700 12.5px/1 "PingFang SC","Hiragino Sans GB",sans-serif;
+  letter-spacing:.30em;color:var(--accent);
+  margin:56px 0 20px;padding-top:16px;border-top:1px solid var(--hair);
+}
+article h3{font:700 23px/1.55 "Songti SC",serif;margin:30px 0 10px}
+article p{margin:0 0 16px}
+.src{
+  display:block;font:12.5px/1.7 "PingFang SC","Hiragino Sans GB",sans-serif;
+  color:var(--muted);margin:-6px 0 14px;
+}
+.src a{color:var(--muted);border-bottom-color:rgba(111,103,91,.35);margin-right:12px}
+ul,ol{padding-left:1.35em;margin:0 0 18px}
+li{margin:.5em 0}
+li::marker{color:var(--accent)}
+blockquote{
+  margin:18px 0;padding:12px 18px;background:#f4efe3;border-left:3px solid var(--hair);
+  color:#4c463c;font-size:17px;
+}
+.takeaway{
+  margin:18px 0 0;padding:22px 24px;background:#f4efe3;
+  border-left:3px solid var(--accent);
+  font:700 20px/1.75 "Songti SC",serif;
+}
+footer{
+  margin-top:56px;padding-top:16px;border-top:1px solid var(--hair);
+  font:12px/1.8 "PingFang SC",sans-serif;color:var(--muted);text-align:center;
+}
+.dlbar{margin:26px 0 6px;text-align:center}
+.dlbtn{
+  display:inline-block;padding:17px 38px;border-radius:12px;background:var(--accent);
+  color:#fff !important;border:none;text-decoration:none;
+  font:700 18px/1 "PingFang SC","Hiragino Sans GB",sans-serif;letter-spacing:.04em;
+  box-shadow:0 5px 16px rgba(168,54,42,.25);
+}
+.dlbtn:active{transform:translateY(1px)}
+.dlhint{margin-top:11px;font:12.5px/1.7 "PingFang SC",sans-serif;color:var(--muted)}
+
+/* 目录页 */
+.index .lead{text-align:center;font-size:16px;color:var(--muted);margin:26px 0 44px}
+.issue{display:block;color:inherit;text-decoration:none;border:none;
+  border-top:1px solid var(--hair);padding:26px 0 10px}
+.issue:hover h2{color:var(--accent)}
+.issue:first-of-type{border-top:none}
+.issue .date{font:700 12px/1 "PingFang SC",sans-serif;letter-spacing:.24em;color:var(--accent)}
+.issue h2{border:none;padding:0;margin:10px 0 8px;letter-spacing:0;
+  font:700 24px/1.5 "Songti SC",serif;color:var(--ink)}
+
+.issue p{margin:0 0 12px;color:#4c463c;font-size:16.5px;line-height:1.85}
+.issue .go{font:12px/1 "PingFang SC",sans-serif;letter-spacing:.16em;color:var(--muted)}
+@media (max-width:700px){
+  html{font-size:16px}
+  body{padding:26px 18px 56px;width:100%;font-size:17px;line-height:1.85}
+  .masthead h1{font-size:clamp(26px,7.6vw,34px);letter-spacing:.06em;margin-bottom:10px}
+  .meta{font-size:10px;letter-spacing:.12em}
+  .lead,.index .lead{font-size:13px;margin:16px 0 24px;line-height:1.7}
+  .issue{padding:16px 0 4px}
+  .issue .date{font-size:10.5px;letter-spacing:.16em}
+  .issue h2{font-size:18px;line-height:1.5;margin:6px 0 6px}
+  .issue p{font-size:13.5px;line-height:1.72;margin:0 0 6px;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .issue .go{font-size:10.5px;letter-spacing:.1em}
+  h2{font-size:11px;margin:38px 0 14px;padding-top:12px}
+  article h3{font-size:19px;line-height:1.5;margin:24px 0 8px}
+  .src{font-size:11px;line-height:1.6}
+  article p{margin:0 0 13px}
+  ul,ol{padding-left:1.1em}
+  .takeaway{font-size:16.5px;line-height:1.7;padding:16px 16px}
+  footer{margin-top:40px;font-size:11px}
+}
+@page{size:A4;margin:16mm 14mm}
+@media print{
+  .dlbar{display:none}
+  html{background:#fff}
+  body{width:auto;box-shadow:none;padding:0}
+  a{color:inherit;border:none}
+  h2,h3{break-after:avoid}
+}
+</style>
+</head>
+<body>
+<header class="masthead">
+  <h1>科技新闻简报</h1>
+  <div class="meta"><span>2026年11月30日（周日）</span><span>11/29 上午 – 11/30 上午（JST）</span></div>
+</header>
+<div class="dlbar"><a class="dlbtn" href="2026-11-30.pdf" download>⬇ 保存这一期（PDF）</a><div class="dlhint">点一下就能存到手机或电脑，不用注册、不用装 App</div></div>
+<h2>一、重大新闻</h2><article class="item"><h3>1. 技嘉澄清 GB300「流入中国」：是 2025 年底合法出口马来西亚的样机</h3><p>针对彭博报道指一台技嘉制造的辉达 GB300 机柜出现在上海、还被当地企业拿去抵押贷款，技嘉 29 日发声明澄清：该设备是 2025 年底合法出口给马来西亚客户的样本机，出口前已依规定取得许可，报道部分内容属媒体臆测，新管制不影响业绩。</p><p class="src">来源：<a href="https://finance.technews.tw/2026/11/30/gigabyte-clarifies-reports-of-gb300-entering-china/">finance.technews.tw</a></p></article><article class="item"><h3>2. 摩根大通反驳「半导体见顶论」：AI 需求可支撑上行周期到 2028 年</h3><p>小摩指出，从库存水位、资本支出与产能扩张、产品交期、长约定价四大指标看，都还没有出现景气循环高峰的典型特征，认为市场评价已过度反映悲观情境，AI 需求有望让上行周期延续到 2028 年。</p><p class="src">来源：<a href="https://finance.technews.tw/2026/11/30/jpmorgan-ai-demand-could-sustain-upcycle-through-2028/">finance.technews.tw</a></p></article><article class="item"><h3>3. AI 代理苦于「失忆」：Graphon Labs 获 3,500 万美元打造持久记忆</h3><p>旧金山新创 Graphon Labs 完成 3,500 万美元 A 轮，由 RRE Ventures 领投，惠普、Energy Impact Partners、Hitachi Ventures 等跟投。公司主攻 AI 代理的长期记忆，解决每次对话「重新认识你」的问题，5 月才结束隐身模式，累计募资已达 4,330 万美元。</p><p class="src">来源：<a href="https://finance.technews.tw/2026/11/30/the-pitch-deck-graphon-used-to-raise-35m-to-solve-ai-agents-amnesia/">finance.technews.tw</a></p></article><article class="item"><h3>4. 北约五国联手采购逾 400 辆 CV90，BAE 拿下 60 亿美元大单</h3><p>瑞典、芬兰、挪威、荷兰、立陶宛共同采购超过 400 辆 CV9035 MkIV 步兵战车，合约总额 60 亿美元，是 BAE Systems 瑞典子公司 Hägglunds 历来最大订单，用来因应俄罗斯对北约北翼与东翼的威胁。</p><p class="src">来源：<a href="https://technews.tw/2026/11/29/5-nato-members-signed-large-cv90-orders/">technews.tw</a></p></article><article class="item"><h3>5. 2.2 万款未审查大语言模型横扫五大平台，风险警示在转载中消失</h3><p>美新联合研究示警，缺乏安全机制的「未审查 LLM」正快速扩散到热门模型托管平台；更严重的是，模型跨平台流通时，原本的风险警示往往一并消失，下游使用者在不知情下面临安全威胁。</p><p class="src">来源：<a href="https://infosecu.technews.tw/2026/11/29/concerns-proliferation-uncensored-ai-models/">infosecu.technews.tw</a></p></article><h2>二、行业动态</h2><ul><li><strong>太空通讯</strong>：卫星雷射通讯的关键在 PAT（指向、捕获、追踪），Starlink V2 Mini 已搭载 Star Tracker 提升长距离收发效率，正带动全球卫星供应链重塑。<a href="https://technews.tw/2026/11/30/satellite-laser-communication-reshapes-global-satellite-supply-chain/">technews.tw</a></li><li><strong>管理</strong>：AI 把管理从「看月报」推向「看即时数据」，领导者的新能力反而变成「知道该忽略什么」。<a href="https://finance.technews.tw/2026/11/29/too-much-ai-data-becomes-decision-making-trap/">finance.technews.tw</a></li><li><strong>医疗科技</strong>：福宝科技获纬创、台杉投资，把医疗复健外骨骼做成消费型产品，抢进长照与全球市场。<a href="https://technews.tw/2026/11/29/gogo-tech-wistron-taiwaniacapital-exoskeleton-robots-long-term-care-3-0-global-markets/">technews.tw</a></li><li><strong>半导体</strong>：野村才刚下修辉达 Rubin 供给，小摩却看好整体周期延续到 2028 年，外资圈对「AI 是否见顶」出现明显分歧。<a href="https://finance.technews.tw/2026/11/28/rubin-mass-production-progress-falls-short-of-expectations/">finance.technews.tw</a></li></ul><h2>三、你可能感兴趣的</h2><ol><li><strong>动物为什么长出脖子</strong>：宾州州立大学研究发现，最早出现脖子的四足动物其实不太能转头，脖子的演化可能与前肢发展有关，而非为了东张西望（《Nature》）。<a href="https://technews.tw/2026/11/30/why-did-animals-evolve-to-have-necks/">technews.tw</a></li><li><strong>AI 的长期记忆成了新赛道</strong>：代理要真的「记得你」，才有机会从玩具变成同事。<a href="https://finance.technews.tw/2026/11/30/the-pitch-deck-graphon-used-to-raise-35m-to-solve-ai-agents-amnesia/">finance.technews.tw</a></li><li><strong>不设防的模型在平台间流窜</strong>：模型越容易取得，风险提示越容易在转载中蒸发。<a href="https://infosecu.technews.tw/2026/11/29/concerns-proliferation-uncensored-ai-models/">infosecu.technews.tw</a></li><li><strong>战车订单也是科技订单</strong>：400 辆 CV90 背后的主动防护、数位化射控，才是单价飙升的原因。<a href="https://technews.tw/2026/11/29/5-nato-members-signed-large-cv90-orders/">technews.tw</a></li><li><strong>卫星雷射通讯</strong>：数万公里外对准微弧度，靠的是「指向、捕获、追踪」三件事。<a href="https://technews.tw/2026/11/30/satellite-laser-communication-reshapes-global-satellite-supply-chain/">technews.tw</a></li></ol><h2>今日看点</h2><p class="takeaway"><strong>同一批芯片，两种叙事：彭博说 GB300 现身上海，技嘉说那是合法出口马来西亚的样机；野村下修辉达供给，小摩却说半导体景气能撑到 2028 年。</strong> 当事实与解读都在拉扯，投资者最需要的不是更多数据，而是判断哪一条才是主线。</p>
+<footer>DeepSeek Harness · 每日 08:30 自动生成</footer>
+</body>
+</html>
