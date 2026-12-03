@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fcfaf4">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="科技简报">
+<title>2026年12月3日（周四） · 科技新闻简报</title>
+<style>
+:root{
+  --ink:#1b1a17; --paper:#fcfaf4; --muted:#6f675b; --accent:#a8362a;
+  --hair:#ddd5c5; --page:#e8e2d5;
+}
+*{box-sizing:border-box}
+html{background:var(--page);-webkit-text-size-adjust:100%}
+body{
+  margin:0 auto; padding:56px 72px 96px; width:min(780px,94vw);
+  background:var(--paper); color:var(--ink);
+  font:19px/1.95 "Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC",serif;
+  box-shadow:0 1px 40px rgba(70,58,38,.12);
+}
+a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(168,54,42,.28)}
+a:hover{border-bottom-color:var(--accent)}
+.masthead{text-align:center;padding:0 0 14px;border-bottom:3px double var(--ink)}
+.masthead h1{font:700 clamp(34px,5.2vw,50px)/1.12 "Songti SC",serif;letter-spacing:.10em;margin:0 0 12px}
+.meta{
+  display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  font:11.5px/1 "PingFang SC","Hiragino Sans GB",sans-serif;
+  letter-spacing:.22em;color:var(--muted);
+}
+.dek{
+  font-size:17px;color:#4c463c;border-left:3px solid var(--accent);
+  padding:2px 0 2px 15px;margin:30px 0 44px;line-height:1.85;
+}
+h2{
+  font:700 12.5px/1 "PingFang SC","Hiragino Sans GB",sans-serif;
+  letter-spacing:.30em;color:var(--accent);
+  margin:56px 0 20px;padding-top:16px;border-top:1px solid var(--hair);
+}
+article h3{font:700 23px/1.55 "Songti SC",serif;margin:30px 0 10px}
+article p{margin:0 0 16px}
+.src{
+  display:block;font:12.5px/1.7 "PingFang SC","Hiragino Sans GB",sans-serif;
+  color:var(--muted);margin:-6px 0 14px;
+}
+.src a{color:var(--muted);border-bottom-color:rgba(111,103,91,.35);margin-right:12px}
+ul,ol{padding-left:1.35em;margin:0 0 18px}
+li{margin:.5em 0}
+li::marker{color:var(--accent)}
+blockquote{
+  margin:18px 0;padding:12px 18px;background:#f4efe3;border-left:3px solid var(--hair);
+  color:#4c463c;font-size:17px;
+}
+.takeaway{
+  margin:18px 0 0;padding:22px 24px;background:#f4efe3;
+  border-left:3px solid var(--accent);
+  font:700 20px/1.75 "Songti SC",serif;
+}
+footer{
+  margin-top:56px;padding-top:16px;border-top:1px solid var(--hair);
+  font:12px/1.8 "PingFang SC",sans-serif;color:var(--muted);text-align:center;
+}
+.dlbar{margin:26px 0 6px;text-align:center}
+.dlbtn{
+  display:inline-block;padding:17px 38px;border-radius:12px;background:var(--accent);
+  color:#fff !important;border:none;text-decoration:none;
+  font:700 18px/1 "PingFang SC","Hiragino Sans GB",sans-serif;letter-spacing:.04em;
+  box-shadow:0 5px 16px rgba(168,54,42,.25);
+}
+.dlbtn:active{transform:translateY(1px)}
+.dlhint{margin-top:11px;font:12.5px/1.7 "PingFang SC",sans-serif;color:var(--muted)}
+
+/* 目录页 */
+.index .lead{text-align:center;font-size:16px;color:var(--muted);margin:26px 0 44px}
+.issue{display:block;color:inherit;text-decoration:none;border:none;
+  border-top:1px solid var(--hair);padding:26px 0 10px}
+.issue:hover h2{color:var(--accent)}
+.issue:first-of-type{border-top:none}
+.issue .date{font:700 12px/1 "PingFang SC",sans-serif;letter-spacing:.24em;color:var(--accent)}
+.issue h2{border:none;padding:0;margin:10px 0 8px;letter-spacing:0;
+  font:700 24px/1.5 "Songti SC",serif;color:var(--ink)}
+
+.issue p{margin:0 0 12px;color:#4c463c;font-size:16.5px;line-height:1.85}
+.issue .go{font:12px/1 "PingFang SC",sans-serif;letter-spacing:.16em;color:var(--muted)}
+@media (max-width:700px){
+  html{font-size:16px}
+  body{padding:26px 18px 56px;width:100%;font-size:17px;line-height:1.85}
+  .masthead h1{font-size:clamp(26px,7.6vw,34px);letter-spacing:.06em;margin-bottom:10px}
+  .meta{font-size:10px;letter-spacing:.12em}
+  .lead,.index .lead{font-size:13px;margin:16px 0 24px;line-height:1.7}
+  .issue{padding:16px 0 4px}
+  .issue .date{font-size:10.5px;letter-spacing:.16em}
+  .issue h2{font-size:18px;line-height:1.5;margin:6px 0 6px}
+  .issue p{font-size:13.5px;line-height:1.72;margin:0 0 6px;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .issue .go{font-size:10.5px;letter-spacing:.1em}
+  h2{font-size:11px;margin:38px 0 14px;padding-top:12px}
+  article h3{font-size:19px;line-height:1.5;margin:24px 0 8px}
+  .src{font-size:11px;line-height:1.6}
+  article p{margin:0 0 13px}
+  ul,ol{padding-left:1.1em}
+  .takeaway{font-size:16.5px;line-height:1.7;padding:16px 16px}
+  footer{margin-top:40px;font-size:11px}
+}
+@page{size:A4;margin:16mm 14mm}
+@media print{
+  .dlbar{display:none}
+  html{background:#fff}
+  body{width:auto;box-shadow:none;padding:0}
+  a{color:inherit;border:none}
+  h2,h3{break-after:avoid}
+}
+</style>
+</head>
+<body>
+<header class="masthead">
+  <h1>科技新闻简报</h1>
+  <div class="meta"><span>2026年12月3日（周四）</span><span>12/2 上午 – 12/3 上午（JST）</span></div>
+</header>
+<div class="dlbar"><a class="dlbtn" href="2026-12-03.pdf" download>⬇ 保存这一期（PDF）</a><div class="dlhint">点一下就能存到手机或电脑，不用注册、不用装 App</div></div>
+<h2>一、重大新闻</h2><article class="item"><h3>1. Claude Mythos 5.2 进驻美国政府云端，四个月找出 12.9 万个漏洞</h3><p>Anthropic 宣布网安模型 Claude Mythos 5.2 首度进入 AWS GovCloud（美国），透过 Amazon Bedrock 提供给已核实资格的美国公共部门网安团队使用。官方指出，先导计划的部分参与机构在 4 个月内回报至少 12.9 万个「已核实」的软体漏洞。</p><p class="src">来源：<a href="https://infosecu.technews.tw/2026/12/03/claude-mythos-deployed-in-us-government-uncovers-129000-vulnerabilities/">infosecu.technews.tw</a></p></article><article class="item"><h3>2. 开源 AI 共同科学家 OpenScientist：临床基因分析从数月缩到几分钟</h3><p>圣路易斯华盛顿大学领军的跨国团队开发开源代理式 AI 平台「OpenScientist」，能在几分钟内完成过去需专家数月才能做完的数据整合、假设验证与机制推导，成果刊登于《Nature Medicine》。</p><p class="src">来源：<a href="https://technews.tw/2026/12/03/open-source-ai-speeds-up-clinical-genomic-data-analysis/">technews.tw</a></p></article><article class="item"><h3>3. MIT 模拟：原子大小的「原始黑洞」若困在恒星内，会由内引爆整颗星</h3><p>MIT 等机构的理论计算显示，若大爆炸后留下的原始黑洞困在类太阳恒星内部，可能逐渐吞食恒星并引发剧烈爆炸，讯号有望被现有望远镜观测到。原始黑洞目前仍属科学假说，但这是可检验的一条路径。</p><p class="src">来源：<a href="https://technews.tw/2026/12/03/primordial-black-holes-destroy-stars/">technews.tw</a></p></article><article class="item"><h3>4. 东芝 AI 声音辨识：极少样本就能听出设备异常，还听得懂工厂行话</h3><p>面对技术人力短缺与老师傅「听音辨位」经验难传承，东芝发表两项 AI 声音辨识技术：只需极少量声音样本即可抓出机械异常声响，并能用过往错误修正纪录提升工厂专有名词的语音辨识准确率。</p><p class="src">来源：<a href="https://technews.tw/2026/12/03/toshiba-few-shot-acoustic-event-detection/">technews.tw</a></p></article><article class="item"><h3>5. 烟草变抗癌药工厂：丹麦团队在烟草中重建紫杉醇生合成路径</h3><p>哥本哈根大学团队成功在烟草植物中重建抗癌药紫杉醇（Taxol）的完整生合成路径，让这种原本主要取自太平洋红豆杉树皮的高价化疗药，可在生长更快、更易改造的植物宿主中制造。</p><p class="src">来源：<a href="https://technews.tw/2026/12/03/tobacco-produces-anticancer-paclitaxel/">technews.tw</a></p></article><h2>二、行业动态</h2><ul><li><strong>AI 应用</strong>：Claude Opus 5.6 做出的互动式简报《The Last Boring Slide》在社群爆红，电影级运镜与 3D 转场让它被称为「史上最强 AI PPT」。<a href="https://technews.tw/2026/12/03/why-claude-built-the-most-powerful-ppt-generation-tool-yet/">technews.tw</a></li><li><strong>穿戴装置</strong>：拓墣认为 2026 年智慧穿戴的竞争重点转向「资料判读与情境服务」，苹果重长期健康资料、Google 强情境、三星攻健康专用模型。<a href="https://technews.tw/2026/12/03/apple-2026-wearables-deepen-ai-integration-shifting-data-interpretation-contextual-services/">technews.tw</a></li><li><strong>半导体</strong>：台积电亚利桑那第五期 12/4 动土，川普将出席，魏哲家带队，外传黄仁勋与马斯克同台。<a href="https://technews.tw/2026/12/01/trump-to-attend-tsmc-new-plant-groundbreaking-ceremony-in-arizona-on-the-4th/">technews.tw</a></li><li><strong>资本市场</strong>：美股 12/6 起进入「23/5」交易时代，周一至周五每天交易 23 小时。<a href="https://finance.technews.tw/2026/12/01/us-stocks-launch-night-trading-december-6th-comprehensive-overview-23-5-trading-era/">finance.technews.tw</a></li></ul><h2>三、你可能感兴趣的</h2><ol><li><strong>原子大的黑洞能炸掉恒星</strong>：如果原始黑洞真的存在，它们可能正藏在恒星里，等着被望远镜抓到。<a href="https://technews.tw/2026/12/03/primordial-black-holes-destroy-stars/">technews.tw</a></li><li><strong>烟草种出抗癌药</strong>：植物合成生物学再下一城，供应链与成本都可能被改写。<a href="https://technews.tw/2026/12/03/tobacco-produces-anticancer-paclitaxel/">technews.tw</a></li><li><strong>AI 科学家的第一份成绩单</strong>：从数月到几分钟，真正的价值不是快，而是能做人类没时间做的假设组合。<a href="https://technews.tw/2026/12/03/open-source-ai-speeds-up-clinical-genomic-data-analysis/">technews.tw</a></li><li><strong>AI 做的 PPT 卷起来了</strong>：当简报能做成互动 3D，办公室政治的载体也要升级。<a href="https://technews.tw/2026/12/03/why-claude-built-the-most-powerful-ppt-generation-tool-yet/">technews.tw</a></li><li><strong>听懂机器的声音</strong>：把「老师傅的耳朵」变成模型，是制造业最难复制的一环。<a href="https://technews.tw/2026/12/03/toshiba-few-shot-acoustic-event-detection/">technews.tw</a></li></ol><h2>今日看点</h2><p class="takeaway"><strong>企业级 AI 的落地，正在「安全」与「科研」两端跑得最快：一边是四个月挖出 12.9 万个漏洞，一边是把数月的基因分析压到几分钟。</strong> 相比之下，消费端的 AI 还在做 PPT——不是技术不够，而是场景还没被定义清楚。</p>
+<footer>DeepSeek Harness · 每日 08:30 自动生成</footer>
+</body>
+</html>
