@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fcfaf4">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="科技简报">
+<title>2026年12月4日（周五） · 科技新闻简报</title>
+<style>
+:root{
+  --ink:#1b1a17; --paper:#fcfaf4; --muted:#6f675b; --accent:#a8362a;
+  --hair:#ddd5c5; --page:#e8e2d5;
+}
+*{box-sizing:border-box}
+html{background:var(--page);-webkit-text-size-adjust:100%}
+body{
+  margin:0 auto; padding:56px 72px 96px; width:min(780px,94vw);
+  background:var(--paper); color:var(--ink);
+  font:19px/1.95 "Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC",serif;
+  box-shadow:0 1px 40px rgba(70,58,38,.12);
+}
+a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(168,54,42,.28)}
+a:hover{border-bottom-color:var(--accent)}
+.masthead{text-align:center;padding:0 0 14px;border-bottom:3px double var(--ink)}
+.masthead h1{font:700 clamp(34px,5.2vw,50px)/1.12 "Songti SC",serif;letter-spacing:.10em;margin:0 0 12px}
+.meta{
+  display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  font:11.5px/1 "PingFang SC","Hiragino Sans GB",sans-serif;
+  letter-spacing:.22em;color:var(--muted);
+}
+.dek{
+  font-size:17px;color:#4c463c;border-left:3px solid var(--accent);
+  padding:2px 0 2px 15px;margin:30px 0 44px;line-height:1.85;
+}
+h2{
+  font:700 12.5px/1 "PingFang SC","Hiragino Sans GB",sans-serif;
+  letter-spacing:.30em;color:var(--accent);
+  margin:56px 0 20px;padding-top:16px;border-top:1px solid var(--hair);
+}
+article h3{font:700 23px/1.55 "Songti SC",serif;margin:30px 0 10px}
+article p{margin:0 0 16px}
+.src{
+  display:block;font:12.5px/1.7 "PingFang SC","Hiragino Sans GB",sans-serif;
+  color:var(--muted);margin:-6px 0 14px;
+}
+.src a{color:var(--muted);border-bottom-color:rgba(111,103,91,.35);margin-right:12px}
+ul,ol{padding-left:1.35em;margin:0 0 18px}
+li{margin:.5em 0}
+li::marker{color:var(--accent)}
+blockquote{
+  margin:18px 0;padding:12px 18px;background:#f4efe3;border-left:3px solid var(--hair);
+  color:#4c463c;font-size:17px;
+}
+.takeaway{
+  margin:18px 0 0;padding:22px 24px;background:#f4efe3;
+  border-left:3px solid var(--accent);
+  font:700 20px/1.75 "Songti SC",serif;
+}
+footer{
+  margin-top:56px;padding-top:16px;border-top:1px solid var(--hair);
+  font:12px/1.8 "PingFang SC",sans-serif;color:var(--muted);text-align:center;
+}
+.dlbar{margin:26px 0 6px;text-align:center}
+.dlbtn{
+  display:inline-block;padding:17px 38px;border-radius:12px;background:var(--accent);
+  color:#fff !important;border:none;text-decoration:none;
+  font:700 18px/1 "PingFang SC","Hiragino Sans GB",sans-serif;letter-spacing:.04em;
+  box-shadow:0 5px 16px rgba(168,54,42,.25);
+}
+.dlbtn:active{transform:translateY(1px)}
+.dlhint{margin-top:11px;font:12.5px/1.7 "PingFang SC",sans-serif;color:var(--muted)}
+
+/* 目录页 */
+.index .lead{text-align:center;font-size:16px;color:var(--muted);margin:26px 0 44px}
+.issue{display:block;color:inherit;text-decoration:none;border:none;
+  border-top:1px solid var(--hair);padding:26px 0 10px}
+.issue:hover h2{color:var(--accent)}
+.issue:first-of-type{border-top:none}
+.issue .date{font:700 12px/1 "PingFang SC",sans-serif;letter-spacing:.24em;color:var(--accent)}
+.issue h2{border:none;padding:0;margin:10px 0 8px;letter-spacing:0;
+  font:700 24px/1.5 "Songti SC",serif;color:var(--ink)}
+
+.issue p{margin:0 0 12px;color:#4c463c;font-size:16.5px;line-height:1.85}
+.issue .go{font:12px/1 "PingFang SC",sans-serif;letter-spacing:.16em;color:var(--muted)}
+@media (max-width:700px){
+  html{font-size:16px}
+  body{padding:26px 18px 56px;width:100%;font-size:17px;line-height:1.85}
+  .masthead h1{font-size:clamp(26px,7.6vw,34px);letter-spacing:.06em;margin-bottom:10px}
+  .meta{font-size:10px;letter-spacing:.12em}
+  .lead,.index .lead{font-size:13px;margin:16px 0 24px;line-height:1.7}
+  .issue{padding:16px 0 4px}
+  .issue .date{font-size:10.5px;letter-spacing:.16em}
+  .issue h2{font-size:18px;line-height:1.5;margin:6px 0 6px}
+  .issue p{font-size:13.5px;line-height:1.72;margin:0 0 6px;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .issue .go{font-size:10.5px;letter-spacing:.1em}
+  h2{font-size:11px;margin:38px 0 14px;padding-top:12px}
+  article h3{font-size:19px;line-height:1.5;margin:24px 0 8px}
+  .src{font-size:11px;line-height:1.6}
+  article p{margin:0 0 13px}
+  ul,ol{padding-left:1.1em}
+  .takeaway{font-size:16.5px;line-height:1.7;padding:16px 16px}
+  footer{margin-top:40px;font-size:11px}
+}
+@page{size:A4;margin:16mm 14mm}
+@media print{
+  .dlbar{display:none}
+  html{background:#fff}
+  body{width:auto;box-shadow:none;padding:0}
+  a{color:inherit;border:none}
+  h2,h3{break-after:avoid}
+}
+</style>
+</head>
+<body>
+<header class="masthead">
+  <h1>科技新闻简报</h1>
+  <div class="meta"><span>2026年12月4日（周五）</span><span>12/3 午后 – 12/4 晚间（JST）</span></div>
+</header>
+<div class="dlbar"><a class="dlbtn" href="2026-12-04.pdf" download>⬇ 保存这一期（PDF）</a><div class="dlhint">点一下就能存到手机或电脑，不用注册、不用装 App</div></div>
+<h2>一、重大新闻</h2><article class="item"><h3>1. 黄仁勋出席参议院听证会，两党轮番质询；马斯克嘲讽「根本是作秀」</h3><p>黄仁勋周四出席美国联邦参议院公开听证会，遭民主、共和两党议员轮番质询，议题涵盖个人关系、涉嫌向中国走私芯片，以及企业应承担的国安责任。马斯克则在 X 上嘲讽这场听证会「只是作秀」，还说若自己上场会格外精彩。</p><p class="src">来源：<a href="https://finance.technews.tw/2026/12/04/mocking-jensen-huangs-congressional-hearing-as-nothing-more-than-a-stunt/">finance.technews.tw</a></p></article><article class="item"><h3>2. 华邦电 11 月营收 305.2 亿元创新高，年增 253.7%</h3><p>受惠记忆体市况升温与客制化记忆体、快闪记忆体出货强劲，华邦电 11 月合并营收达 305.20 亿元，月增 3.95%、年增 253.67%，首度跨越 300 亿元大关；前 11 月营收 2,403.08 亿元、年增 201.76%。</p><p class="src">来源：<a href="https://finance.technews.tw/2026/12/04/winbonds-november-revenue-surpasses-nt30-billion-mark-hitting-a-new-high/">finance.technews.tw</a></p></article><article class="item"><h3>3. 神盾以换股加现金收购创星电路 95% 股权，抢 AI 与智慧记忆体</h3><p>神盾与创星电路设计 12 月 4 日分别召开董事会，通过以股份交换及现金收购方式取得创星约 95% 股权，预计 2027 年 2 月 1 日交割，借此强化 AI、HPC 与智慧记忆体的系统整合能力。</p><p class="src">来源：<a href="https://finance.technews.tw/2026/12/04/egis-acquires-95-stake-in-chuangxing-circuit-design-via-stock-and-cash-deal/">finance.technews.tw</a></p></article><article class="item"><h3>4. Anthropic 论文没有破解 RSA，却意外加速后量子密码迁移</h3><p>Anthropic 11 月 30 日发表的数学论文一度被传将破解 RSA，实际只涉及对后量子密码 ML-KEM 与 ML-DSA 的理论攻击，且仍需极大规模量子电脑才能实现。但这场风波已促使企业与政府重新盘点加密资产、加快迁移时程。</p><p class="src">来源：<a href="https://infosecu.technews.tw/2026/12/04/anthropic-paper-leaves-rsa-encryption-intact-as-global-cybersecurity-panic-intensifies/">infosecu.technews.tw</a></p></article><article class="item"><h3>5. 散热需求强：双鸿 11 月营收 41.86 亿元、年增 71.3%</h3><p>双鸿 11 月营收 41.86 亿元，月增 24.1%、年增 71.3%，前 11 月 345.98 亿元、年增 69.1%，反映 AI 伺服器液冷与散热模组出货持续放量。</p><p class="src">来源：<a href="https://finance.technews.tw/2026/12/04/auras-3324-202611-financial-report/">finance.technews.tw</a></p></article><h2>二、行业动态</h2><ul><li><strong>被动元件</strong>：日电贸 11 月营收 25.22 亿元，月增 25.1%、年增 96.5%，前 11 月年增 37.7%。<a href="https://finance.technews.tw/2026/12/04/ndb-3090-202611-financial-report/">finance.technews.tw</a></li><li><strong>载板</strong>：景硕 11 月营收 54.72 亿元，月增 2.0%、年增 55.4%，前 11 月年增 37.3%。<a href="https://finance.technews.tw/2026/12/04/kinsus-3189-202611-financial-report/">finance.technews.tw</a></li><li><strong>通路</strong>：联强 11 月营收 527.82 亿元，月减 10.8%、年增 27.0%，前 11 月年增 85.8%。<a href="https://finance.technews.tw/2026/12/04/synnex-2347-202611-financial-report/">finance.technews.tw</a></li><li><strong>IC 设计</strong>：义隆 11 月营收 4.29 亿元，月减 7.0%、年减 54.7%，反映 PC 周边需求仍疲弱。<a href="https://finance.technews.tw/2026/12/04/elan-2458-202611-financial-report/">finance.technews.tw</a></li><li><strong>金融</strong>：台新新光金合并前举行圣诞点灯，银行总经理提醒客户「认明官网」防诈。<a href="https://finance.technews.tw/2026/12/04/verify-the-official-website/">finance.technews.tw</a></li></ul><h2>三、你可能感兴趣的</h2><ol><li><strong>RSA 没被破解，但大家都被吓到了</strong>：一篇理论论文就让全球加密迁移提速，说明「量子威胁」的心理效应已经先于技术效应发生。<a href="https://infosecu.technews.tw/2026/12/04/anthropic-paper-leaves-rsa-encryption-intact-as-global-cybersecurity-panic-intensifies/">infosecu.technews.tw</a></li><li><strong>记忆体超级周期有多猛</strong>：华邦电单月营收年增 253%，前 11 月年增 201%，数字比任何分析师报告都直白。<a href="https://finance.technews.tw/2026/12/04/winbonds-november-revenue-surpasses-nt30-billion-mark-hitting-a-new-high/">finance.technews.tw</a></li><li><strong>马斯克看戏</strong>：他嘲讽国会听证是作秀，也间接点出这场质询的政治性质。<a href="https://finance.technews.tw/2026/12/04/mocking-jensen-huangs-congressional-hearing-as-nothing-more-than-a-stunt/">finance.technews.tw</a></li><li><strong>并购补 AI 拼图</strong>：神盾买创星，目标直指 AI、HPC 与智慧记忆体的整合方案。<a href="https://finance.technews.tw/2026/12/04/egis-acquires-95-stake-in-chuangxing-circuit-design-via-stock-and-cash-deal/">finance.technews.tw</a></li><li><strong>散热比芯片还赚</strong>：双鸿营收年增 71%，AI 的「热」正在变成一门好生意。<a href="https://finance.technews.tw/2026/12/04/auras-3324-202611-financial-report/">finance.technews.tw</a></li></ol><h2>今日看点</h2><p class="takeaway"><strong>记忆体与散热的营收数字，证明 AI 硬件需求仍在加速；但黄仁勋的听证会说明，「合规」正在成为与研发并列的成本项。</strong> 一边是订单，一边是传票，这就是 2026 年 AI 供应链的日常。</p>
+<footer>DeepSeek Harness · 每日 08:30 自动生成</footer>
+</body>
+</html>
