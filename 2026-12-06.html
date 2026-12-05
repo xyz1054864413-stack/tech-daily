@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fcfaf4">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="科技简报">
+<title>2026年12月6日（周日） · 科技新闻简报</title>
+<style>
+:root{
+  --ink:#1b1a17; --paper:#fcfaf4; --muted:#6f675b; --accent:#a8362a;
+  --hair:#ddd5c5; --page:#e8e2d5;
+}
+*{box-sizing:border-box}
+html{background:var(--page);-webkit-text-size-adjust:100%}
+body{
+  margin:0 auto; padding:56px 72px 96px; width:min(780px,94vw);
+  background:var(--paper); color:var(--ink);
+  font:19px/1.95 "Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC",serif;
+  box-shadow:0 1px 40px rgba(70,58,38,.12);
+}
+a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(168,54,42,.28)}
+a:hover{border-bottom-color:var(--accent)}
+.masthead{text-align:center;padding:0 0 14px;border-bottom:3px double var(--ink)}
+.masthead h1{font:700 clamp(34px,5.2vw,50px)/1.12 "Songti SC",serif;letter-spacing:.10em;margin:0 0 12px}
+.meta{
+  display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  font:11.5px/1 "PingFang SC","Hiragino Sans GB",sans-serif;
+  letter-spacing:.22em;color:var(--muted);
+}
+.dek{
+  font-size:17px;color:#4c463c;border-left:3px solid var(--accent);
+  padding:2px 0 2px 15px;margin:30px 0 44px;line-height:1.85;
+}
+h2{
+  font:700 12.5px/1 "PingFang SC","Hiragino Sans GB",sans-serif;
+  letter-spacing:.30em;color:var(--accent);
+  margin:56px 0 20px;padding-top:16px;border-top:1px solid var(--hair);
+}
+article h3{font:700 23px/1.55 "Songti SC",serif;margin:30px 0 10px}
+article p{margin:0 0 16px}
+.src{
+  display:block;font:12.5px/1.7 "PingFang SC","Hiragino Sans GB",sans-serif;
+  color:var(--muted);margin:-6px 0 14px;
+}
+.src a{color:var(--muted);border-bottom-color:rgba(111,103,91,.35);margin-right:12px}
+ul,ol{padding-left:1.35em;margin:0 0 18px}
+li{margin:.5em 0}
+li::marker{color:var(--accent)}
+blockquote{
+  margin:18px 0;padding:12px 18px;background:#f4efe3;border-left:3px solid var(--hair);
+  color:#4c463c;font-size:17px;
+}
+.takeaway{
+  margin:18px 0 0;padding:22px 24px;background:#f4efe3;
+  border-left:3px solid var(--accent);
+  font:700 20px/1.75 "Songti SC",serif;
+}
+footer{
+  margin-top:56px;padding-top:16px;border-top:1px solid var(--hair);
+  font:12px/1.8 "PingFang SC",sans-serif;color:var(--muted);text-align:center;
+}
+.dlbar{margin:26px 0 6px;text-align:center}
+.dlbtn{
+  display:inline-block;padding:17px 38px;border-radius:12px;background:var(--accent);
+  color:#fff !important;border:none;text-decoration:none;
+  font:700 18px/1 "PingFang SC","Hiragino Sans GB",sans-serif;letter-spacing:.04em;
+  box-shadow:0 5px 16px rgba(168,54,42,.25);
+}
+.dlbtn:active{transform:translateY(1px)}
+.dlhint{margin-top:11px;font:12.5px/1.7 "PingFang SC",sans-serif;color:var(--muted)}
+
+/* 目录页 */
+.index .lead{text-align:center;font-size:16px;color:var(--muted);margin:26px 0 44px}
+.issue{display:block;color:inherit;text-decoration:none;border:none;
+  border-top:1px solid var(--hair);padding:26px 0 10px}
+.issue:hover h2{color:var(--accent)}
+.issue:first-of-type{border-top:none}
+.issue .date{font:700 12px/1 "PingFang SC",sans-serif;letter-spacing:.24em;color:var(--accent)}
+.issue h2{border:none;padding:0;margin:10px 0 8px;letter-spacing:0;
+  font:700 24px/1.5 "Songti SC",serif;color:var(--ink)}
+
+.issue p{margin:0 0 12px;color:#4c463c;font-size:16.5px;line-height:1.85}
+.issue .go{font:12px/1 "PingFang SC",sans-serif;letter-spacing:.16em;color:var(--muted)}
+@media (max-width:700px){
+  html{font-size:16px}
+  body{padding:26px 18px 56px;width:100%;font-size:17px;line-height:1.85}
+  .masthead h1{font-size:clamp(26px,7.6vw,34px);letter-spacing:.06em;margin-bottom:10px}
+  .meta{font-size:10px;letter-spacing:.12em}
+  .lead,.index .lead{font-size:13px;margin:16px 0 24px;line-height:1.7}
+  .issue{padding:16px 0 4px}
+  .issue .date{font-size:10.5px;letter-spacing:.16em}
+  .issue h2{font-size:18px;line-height:1.5;margin:6px 0 6px}
+  .issue p{font-size:13.5px;line-height:1.72;margin:0 0 6px;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .issue .go{font-size:10.5px;letter-spacing:.1em}
+  h2{font-size:11px;margin:38px 0 14px;padding-top:12px}
+  article h3{font-size:19px;line-height:1.5;margin:24px 0 8px}
+  .src{font-size:11px;line-height:1.6}
+  article p{margin:0 0 13px}
+  ul,ol{padding-left:1.1em}
+  .takeaway{font-size:16.5px;line-height:1.7;padding:16px 16px}
+  footer{margin-top:40px;font-size:11px}
+}
+@page{size:A4;margin:16mm 14mm}
+@media print{
+  .dlbar{display:none}
+  html{background:#fff}
+  body{width:auto;box-shadow:none;padding:0}
+  a{color:inherit;border:none}
+  h2,h3{break-after:avoid}
+}
+</style>
+</head>
+<body>
+<header class="masthead">
+  <h1>科技新闻简报</h1>
+  <div class="meta"><span>2026年12月6日（周日）</span><span>12/5 上午 – 12/6 上午（JST）</span></div>
+</header>
+<div class="dlbar"><a class="dlbtn" href="2026-12-06.pdf" download>⬇ 保存这一期（PDF）</a><div class="dlhint">点一下就能存到手机或电脑，不用注册、不用装 App</div></div>
+<h2>一、重大新闻</h2><article class="item"><h3>1. 鸿海 11 月营收 1.26 兆元，AI 伺服器续当火车头</h3><p>鸿海公布 11 月合并营收 1.26 兆元，在 AI 伺服器出货带动下维持高档。市场关注下周辉达与 CSP 客户的新一轮拉货，能否让第四季淡季不淡。</p><p class="src">来源：<a href="https://finance.technews.tw/2026/12/05/hon-hai-2317-202611-financial-report/">finance.technews.tw</a></p></article><article class="item"><h3>2. 大立光 11 月营收月减 14.8%，光学需求转弱信号</h3><p>大立光 11 月营收较 10 月下滑 14.8%，反映智慧手机镜头进入传统淡季，加上记忆体涨价压缩品牌在相机规格上的加码空间，光学供应链短期承压。</p><p class="src">来源：<a href="https://finance.technews.tw/2026/12/05/largan-3008-202611-financial-report/">finance.technews.tw</a></p></article><article class="item"><h3>3. ALMA 捕捉恒星最后一次「心跳」，红巨星告别前留下巨大气体环</h3><p>天文学家以 ALMA 在麒麟座方向、距地球约 12,000 光年的恒星 IRAS 06530-0213 周围发现巨大气体环，认为它记录了恒星离开红巨星阶段前最后一次热脉冲。这类观测能帮助理解太阳未来的命运。</p><p class="src">来源：<a href="https://technews.tw/2026/12/06/thermal-pulses-before-a-star-death/">technews.tw</a></p></article><article class="item"><h3>4. 打一针撑数周：美国团队开发退化性关节炎新型水凝胶</h3><p>纽约州立大学水牛城分校团队开发可注射水凝胶，目标是以单次微创注射同时改善关节润滑与药物传递，让疗效持续数周，为退化性关节炎提供侵入性更低的选项。</p><p class="src">来源：<a href="https://technews.tw/2026/12/06/a-single-injection-could-lubricate-joints-and-fight-osteoarthritis-for-weeks/">technews.tw</a></p></article><article class="item"><h3>5. 记忆体涨价下的两样情：顺达 11 月营收月增 45.5%</h3><p>电池模组厂顺达 11 月营收月增 45.5%，受惠 AI 伺服器与储能需求；同一时间记忆体模组厂爱普* 月减 11.2%，显示涨价对不同零组件的效果并不一致。</p><p class="src">来源：<a href="https://finance.technews.tw/2026/12/05/dynapack-3211-202611-financial-report/">finance.technews.tw</a></p></article><h2>二、行业动态</h2><ul><li><strong>零组件</strong>：鸿准 11 月营收月增 0.3%，维持平稳。<a href="https://finance.technews.tw/2026/12/05/ftc-2354-202611-financial-report/">finance.technews.tw</a></li><li><strong>记忆体</strong>：爱普* 11 月营收月减 11.2%，高价环境下的拉货节奏出现分歧。<a href="https://finance.technews.tw/2026/12/05/ap-memory-6531-202611-financial-report/">finance.technews.tw</a></li><li><strong>半导体</strong>：台积电亚利桑那 Fab 5 动土后，市场开始评估 1.4 奈米在美国量产的时程与成本。<a href="https://finance.technews.tw/2026/12/05/tsmc-breaks-ground-on-new-arizona-plant/">finance.technews.tw</a></li><li><strong>AI 代理</strong>：Gemini 代理新增电商购物与代打电话，代理应用从资讯走向交易。<a href="https://technews.tw/2026/12/04/gemini-agents-new-e-commerce-shopping-phone-calls-expand-ai-scenarios/">technews.tw</a></li></ul><h2>三、你可能感兴趣的</h2><ol><li><strong>恒星的最后一次心跳</strong>：太阳在几十亿年后也会经历这个阶段，这道气体环像是一张「未来预告」。<a href="https://technews.tw/2026/12/06/thermal-pulses-before-a-star-death/">technews.tw</a></li><li><strong>一针撑数周</strong>：把润滑与给药合并成一次注射，对怕开刀的长辈是实际的好消息。<a href="https://technews.tw/2026/12/06/a-single-injection-could-lubricate-joints-and-fight-osteoarthritis-for-weeks/">technews.tw</a></li><li><strong>AI 硬体的两样情</strong>：伺服器与储能拉货强劲，手机光学却在淡季下滑。<a href="https://finance.technews.tw/2026/12/05/largan-3008-202611-financial-report/">finance.technews.tw</a></li><li><strong>鸿海 1.26 兆</strong>：AI 伺服器已成为代工龙头的营收主引擎。<a href="https://finance.technews.tw/2026/12/05/hon-hai-2317-202611-financial-report/">finance.technews.tw</a></li><li><strong>「代打电话」才是真门槛</strong>：语音、身分验证与授权，比生成文字难得多。<a href="https://technews.tw/2026/12/04/gemini-agents-new-e-commerce-shopping-phone-calls-expand-ai-scenarios/">technews.tw</a></li></ol><h2>今日看点</h2><p class="takeaway"><strong>周末的数字很直白：AI 伺服器与储能还在拉货，手机光学却已进入淡季。</strong> 记忆体涨价正在重分配整条供应链的利润——有人月增 45%，有人月减 15%，同一个「AI 繁荣」并非人人受益。</p>
+<footer>DeepSeek Harness · 每日 08:30 自动生成</footer>
+</body>
+</html>
