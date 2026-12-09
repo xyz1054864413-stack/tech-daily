@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fcfaf4">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="科技简报">
+<title>2026年12月9日（周三） · 科技新闻简报</title>
+<style>
+:root{
+  --ink:#1b1a17; --paper:#fcfaf4; --muted:#6f675b; --accent:#a8362a;
+  --hair:#ddd5c5; --page:#e8e2d5;
+}
+*{box-sizing:border-box}
+html{background:var(--page);-webkit-text-size-adjust:100%}
+body{
+  margin:0 auto; padding:56px 72px 96px; width:min(780px,94vw);
+  background:var(--paper); color:var(--ink);
+  font:19px/1.95 "Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC",serif;
+  box-shadow:0 1px 40px rgba(70,58,38,.12);
+}
+a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(168,54,42,.28)}
+a:hover{border-bottom-color:var(--accent)}
+.masthead{text-align:center;padding:0 0 14px;border-bottom:3px double var(--ink)}
+.masthead h1{font:700 clamp(34px,5.2vw,50px)/1.12 "Songti SC",serif;letter-spacing:.10em;margin:0 0 12px}
+.meta{
+  display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  font:11.5px/1 "PingFang SC","Hiragino Sans GB",sans-serif;
+  letter-spacing:.22em;color:var(--muted);
+}
+.dek{
+  font-size:17px;color:#4c463c;border-left:3px solid var(--accent);
+  padding:2px 0 2px 15px;margin:30px 0 44px;line-height:1.85;
+}
+h2{
+  font:700 12.5px/1 "PingFang SC","Hiragino Sans GB",sans-serif;
+  letter-spacing:.30em;color:var(--accent);
+  margin:56px 0 20px;padding-top:16px;border-top:1px solid var(--hair);
+}
+article h3{font:700 23px/1.55 "Songti SC",serif;margin:30px 0 10px}
+article p{margin:0 0 16px}
+.src{
+  display:block;font:12.5px/1.7 "PingFang SC","Hiragino Sans GB",sans-serif;
+  color:var(--muted);margin:-6px 0 14px;
+}
+.src a{color:var(--muted);border-bottom-color:rgba(111,103,91,.35);margin-right:12px}
+ul,ol{padding-left:1.35em;margin:0 0 18px}
+li{margin:.5em 0}
+li::marker{color:var(--accent)}
+blockquote{
+  margin:18px 0;padding:12px 18px;background:#f4efe3;border-left:3px solid var(--hair);
+  color:#4c463c;font-size:17px;
+}
+.takeaway{
+  margin:18px 0 0;padding:22px 24px;background:#f4efe3;
+  border-left:3px solid var(--accent);
+  font:700 20px/1.75 "Songti SC",serif;
+}
+footer{
+  margin-top:56px;padding-top:16px;border-top:1px solid var(--hair);
+  font:12px/1.8 "PingFang SC",sans-serif;color:var(--muted);text-align:center;
+}
+.dlbar{margin:26px 0 6px;text-align:center}
+.dlbtn{
+  display:inline-block;padding:17px 38px;border-radius:12px;background:var(--accent);
+  color:#fff !important;border:none;text-decoration:none;
+  font:700 18px/1 "PingFang SC","Hiragino Sans GB",sans-serif;letter-spacing:.04em;
+  box-shadow:0 5px 16px rgba(168,54,42,.25);
+}
+.dlbtn:active{transform:translateY(1px)}
+.dlhint{margin-top:11px;font:12.5px/1.7 "PingFang SC",sans-serif;color:var(--muted)}
+
+/* 目录页 */
+.index .lead{text-align:center;font-size:16px;color:var(--muted);margin:26px 0 44px}
+.issue{display:block;color:inherit;text-decoration:none;border:none;
+  border-top:1px solid var(--hair);padding:26px 0 10px}
+.issue:hover h2{color:var(--accent)}
+.issue:first-of-type{border-top:none}
+.issue .date{font:700 12px/1 "PingFang SC",sans-serif;letter-spacing:.24em;color:var(--accent)}
+.issue h2{border:none;padding:0;margin:10px 0 8px;letter-spacing:0;
+  font:700 24px/1.5 "Songti SC",serif;color:var(--ink)}
+
+.issue p{margin:0 0 12px;color:#4c463c;font-size:16.5px;line-height:1.85}
+.issue .go{font:12px/1 "PingFang SC",sans-serif;letter-spacing:.16em;color:var(--muted)}
+@media (max-width:700px){
+  html{font-size:16px}
+  body{padding:26px 18px 56px;width:100%;font-size:17px;line-height:1.85}
+  .masthead h1{font-size:clamp(26px,7.6vw,34px);letter-spacing:.06em;margin-bottom:10px}
+  .meta{font-size:10px;letter-spacing:.12em}
+  .lead,.index .lead{font-size:13px;margin:16px 0 24px;line-height:1.7}
+  .issue{padding:16px 0 4px}
+  .issue .date{font-size:10.5px;letter-spacing:.16em}
+  .issue h2{font-size:18px;line-height:1.5;margin:6px 0 6px}
+  .issue p{font-size:13.5px;line-height:1.72;margin:0 0 6px;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .issue .go{font-size:10.5px;letter-spacing:.1em}
+  h2{font-size:11px;margin:38px 0 14px;padding-top:12px}
+  article h3{font-size:19px;line-height:1.5;margin:24px 0 8px}
+  .src{font-size:11px;line-height:1.6}
+  article p{margin:0 0 13px}
+  ul,ol{padding-left:1.1em}
+  .takeaway{font-size:16.5px;line-height:1.7;padding:16px 16px}
+  footer{margin-top:40px;font-size:11px}
+}
+@page{size:A4;margin:16mm 14mm}
+@media print{
+  .dlbar{display:none}
+  html{background:#fff}
+  body{width:auto;box-shadow:none;padding:0}
+  a{color:inherit;border:none}
+  h2,h3{break-after:avoid}
+}
+</style>
+</head>
+<body>
+<header class="masthead">
+  <h1>科技新闻简报</h1>
+  <div class="meta"><span>2026年12月9日（周三）</span><span>12/8 上午 – 12/9 上午（JST）</span></div>
+</header>
+<div class="dlbar"><a class="dlbtn" href="2026-12-09.pdf" download>⬇ 保存这一期（PDF）</a><div class="dlhint">点一下就能存到手机或电脑，不用注册、不用装 App</div></div>
+<h2>一、重大新闻</h2><article class="item"><h3>1. 业余天文迷用 OpenAI 工具翻 NASA 旧资料，从千万颗恒星筛出潜在行星讯号</h3><p>两名业余天文爱好者分别以 OpenAI 的 AI 工具搜寻 NASA 太空望远镜的公开资料，从千万颗恒星的光变曲线中筛出多组疑似行星讯号；其中两个讯号后续也获 SETI 研究所天文学家在另一次搜寻中独立找到，不过是否真有行星仍待观测确认。</p><p class="src">来源：<a href="https://technews.tw/2026/12/09/ai-mines-historical-nasa-data/">technews.tw</a></p></article><article class="item"><h3>2. 拓墣：2027 年 AI 代理防御转向「整条工作流的零信任」</h3><p>拓墣产研指出，多代理系统将成为企业自动化核心，过去只审查单一输入输出的「安检门」模式已不够用；面对间接提示词注入、跨代理权限提升等攻击，企业资安防线将转向整条工作流程的零信任验证。</p><p class="src">来源：<a href="https://infosecu.technews.tw/2026/12/09/next-gen-ai-agent-defense-zero-trust-cloud-native/">infosecu.technews.tw</a></p></article><article class="item"><h3>3. 环球晶 11 月营收 50.35 亿元，矽晶圆需求回稳</h3><p>环球晶 11 月合并营收 50.35 亿元，显示矽晶圆在 AI 与记忆体需求带动下逐步回稳，市场关注 2027 年长约价格能否跟着上调。</p><p class="src">来源：<a href="https://finance.technews.tw/2026/12/08/gwc-6488-202611-financial-report/">finance.technews.tw</a></p></article><article class="item"><h3>4. 旭隼 11 月营收月增 26.9%，UPS 与储能需求强劲</h3><p>不断电系统与储能厂旭隼 11 月营收月增 26.9%，反映资料中心备援电力与电网稳定需求同步升温。</p><p class="src">来源：<a href="https://finance.technews.tw/2026/12/08/voltronic-6409-202611-financial-report/">finance.technews.tw</a></p></article><article class="item"><h3>5. 旺矽 11 月营收 23.13 亿元，AI 测试需求撑住探针卡</h3><p>探针卡厂旺矽 11 月营收 23.13 亿元，在 AI 晶片测试需求带动下维持高档，成为这波 AI 硬体链中较不受终端消费影响的环节。</p><p class="src">来源：<a href="https://finance.technews.tw/2026/12/08/mpi-6223-202611-financial-report/">finance.technews.tw</a></p></article><h2>二、行业动态</h2><ul><li><strong>IP 设计</strong>：M31 11 月营收月减 26.7%，反映成熟制程 IP 授权节奏仍不稳。<a href="https://finance.technews.tw/2026/12/08/m31-6643-202611-financial-report/">finance.technews.tw</a></li><li><strong>矽晶圆</strong>：中美晶 11 月营收 70.98 亿元，与环球晶同步回稳。<a href="https://finance.technews.tw/2026/12/08/sas-5483-202611-financial-report/">finance.technews.tw</a></li><li><strong>载板</strong>：欣兴 11 月营收月增 4.0%，ABF 载板受 AI 晶片带动。<a href="https://finance.technews.tw/2026/12/08/unimicron-3037-202611-financial-report/">finance.technews.tw</a></li><li><strong>散热</strong>：力致 11 月营收月减 12.9%，年底拉货节奏转弱。<a href="https://finance.technews.tw/2026/12/08/forcecon-3483-202611-financial-report/">finance.technews.tw</a></li><li><strong>连接器</strong>：优群 11 月营收月减 4.3%，PC 周边需求仍平淡。<a href="https://finance.technews.tw/2026/12/08/argosy-3217-202611-financial-report/">finance.technews.tw</a></li></ul><h2>三、你可能感兴趣的</h2><ol><li><strong>业余者也能挖到行星</strong>：两个人在家用 AI 翻旧资料，就找到可能的系外行星讯号——科学发现的门槛正在改变。<a href="https://technews.tw/2026/12/09/ai-mines-historical-nasa-data/">technews.tw</a></li><li><strong>AI 代理的「内鬼」风险</strong>：真正的攻击不是骇进模型，而是污染低权限代理，再让它把恶意指令传给高权限代理。<a href="https://infosecu.technews.tw/2026/12/09/next-gen-ai-agent-defense-zero-trust-cloud-native/">infosecu.technews.tw</a></li><li><strong>矽晶圆回稳</strong>：AI 与记忆体需求让上游材料先看到春天。<a href="https://finance.technews.tw/2026/12/08/gwc-6488-202611-financial-report/">finance.technews.tw</a></li><li><strong>UPS 也是 AI 概念股</strong>：资料中心不能断电，备援电力成了隐形受惠者。<a href="https://finance.technews.tw/2026/12/08/voltronic-6409-202611-financial-report/">finance.technews.tw</a></li><li><strong>探针卡的需求很硬</strong>：AI 晶片每一颗都要测，测试环节比消费电子稳定。<a href="https://finance.technews.tw/2026/12/08/mpi-6223-202611-financial-report/">finance.technews.tw</a></li></ol><h2>今日看点</h2><p class="takeaway"><strong>AI 的两端同时在上演：一端是业余者用 AI 从 NASA 旧资料里挖出行星讯号，另一端是企业开始用零信任防 AI 代理「内鬼」。</strong> 同一个技术，一边降低发现的门槛，一边提高防御的门槛。</p>
+<footer>DeepSeek Harness · 每日 08:30 自动生成</footer>
+</body>
+</html>
