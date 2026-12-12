@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fcfaf4">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="科技简报">
+<title>2026年12月12日（周六） · 科技新闻简报</title>
+<style>
+:root{
+  --ink:#1b1a17; --paper:#fcfaf4; --muted:#6f675b; --accent:#a8362a;
+  --hair:#ddd5c5; --page:#e8e2d5;
+}
+*{box-sizing:border-box}
+html{background:var(--page);-webkit-text-size-adjust:100%}
+body{
+  margin:0 auto; padding:56px 72px 96px; width:min(780px,94vw);
+  background:var(--paper); color:var(--ink);
+  font:19px/1.95 "Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC",serif;
+  box-shadow:0 1px 40px rgba(70,58,38,.12);
+}
+a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(168,54,42,.28)}
+a:hover{border-bottom-color:var(--accent)}
+.masthead{text-align:center;padding:0 0 14px;border-bottom:3px double var(--ink)}
+.masthead h1{font:700 clamp(34px,5.2vw,50px)/1.12 "Songti SC",serif;letter-spacing:.10em;margin:0 0 12px}
+.meta{
+  display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  font:11.5px/1 "PingFang SC","Hiragino Sans GB",sans-serif;
+  letter-spacing:.22em;color:var(--muted);
+}
+.dek{
+  font-size:17px;color:#4c463c;border-left:3px solid var(--accent);
+  padding:2px 0 2px 15px;margin:30px 0 44px;line-height:1.85;
+}
+h2{
+  font:700 12.5px/1 "PingFang SC","Hiragino Sans GB",sans-serif;
+  letter-spacing:.30em;color:var(--accent);
+  margin:56px 0 20px;padding-top:16px;border-top:1px solid var(--hair);
+}
+article h3{font:700 23px/1.55 "Songti SC",serif;margin:30px 0 10px}
+article p{margin:0 0 16px}
+.src{
+  display:block;font:12.5px/1.7 "PingFang SC","Hiragino Sans GB",sans-serif;
+  color:var(--muted);margin:-6px 0 14px;
+}
+.src a{color:var(--muted);border-bottom-color:rgba(111,103,91,.35);margin-right:12px}
+ul,ol{padding-left:1.35em;margin:0 0 18px}
+li{margin:.5em 0}
+li::marker{color:var(--accent)}
+blockquote{
+  margin:18px 0;padding:12px 18px;background:#f4efe3;border-left:3px solid var(--hair);
+  color:#4c463c;font-size:17px;
+}
+.takeaway{
+  margin:18px 0 0;padding:22px 24px;background:#f4efe3;
+  border-left:3px solid var(--accent);
+  font:700 20px/1.75 "Songti SC",serif;
+}
+footer{
+  margin-top:56px;padding-top:16px;border-top:1px solid var(--hair);
+  font:12px/1.8 "PingFang SC",sans-serif;color:var(--muted);text-align:center;
+}
+.dlbar{margin:26px 0 6px;text-align:center}
+.dlbtn{
+  display:inline-block;padding:17px 38px;border-radius:12px;background:var(--accent);
+  color:#fff !important;border:none;text-decoration:none;
+  font:700 18px/1 "PingFang SC","Hiragino Sans GB",sans-serif;letter-spacing:.04em;
+  box-shadow:0 5px 16px rgba(168,54,42,.25);
+}
+.dlbtn:active{transform:translateY(1px)}
+.dlhint{margin-top:11px;font:12.5px/1.7 "PingFang SC",sans-serif;color:var(--muted)}
+
+/* 目录页 */
+.index .lead{text-align:center;font-size:16px;color:var(--muted);margin:26px 0 44px}
+.issue{display:block;color:inherit;text-decoration:none;border:none;
+  border-top:1px solid var(--hair);padding:26px 0 10px}
+.issue:hover h2{color:var(--accent)}
+.issue:first-of-type{border-top:none}
+.issue .date{font:700 12px/1 "PingFang SC",sans-serif;letter-spacing:.24em;color:var(--accent)}
+.issue h2{border:none;padding:0;margin:10px 0 8px;letter-spacing:0;
+  font:700 24px/1.5 "Songti SC",serif;color:var(--ink)}
+
+.issue p{margin:0 0 12px;color:#4c463c;font-size:16.5px;line-height:1.85}
+.issue .go{font:12px/1 "PingFang SC",sans-serif;letter-spacing:.16em;color:var(--muted)}
+@media (max-width:700px){
+  html{font-size:16px}
+  body{padding:26px 18px 56px;width:100%;font-size:17px;line-height:1.85}
+  .masthead h1{font-size:clamp(26px,7.6vw,34px);letter-spacing:.06em;margin-bottom:10px}
+  .meta{font-size:10px;letter-spacing:.12em}
+  .lead,.index .lead{font-size:13px;margin:16px 0 24px;line-height:1.7}
+  .issue{padding:16px 0 4px}
+  .issue .date{font-size:10.5px;letter-spacing:.16em}
+  .issue h2{font-size:18px;line-height:1.5;margin:6px 0 6px}
+  .issue p{font-size:13.5px;line-height:1.72;margin:0 0 6px;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .issue .go{font-size:10.5px;letter-spacing:.1em}
+  h2{font-size:11px;margin:38px 0 14px;padding-top:12px}
+  article h3{font-size:19px;line-height:1.5;margin:24px 0 8px}
+  .src{font-size:11px;line-height:1.6}
+  article p{margin:0 0 13px}
+  ul,ol{padding-left:1.1em}
+  .takeaway{font-size:16.5px;line-height:1.7;padding:16px 16px}
+  footer{margin-top:40px;font-size:11px}
+}
+@page{size:A4;margin:16mm 14mm}
+@media print{
+  .dlbar{display:none}
+  html{background:#fff}
+  body{width:auto;box-shadow:none;padding:0}
+  a{color:inherit;border:none}
+  h2,h3{break-after:avoid}
+}
+</style>
+</head>
+<body>
+<header class="masthead">
+  <h1>科技新闻简报</h1>
+  <div class="meta"><span>2026年12月12日（周六）</span><span>12/11 上午 – 12/12 上午（JST）</span></div>
+</header>
+<div class="dlbar"><a class="dlbtn" href="2026-12-12.pdf" download>⬇ 保存这一期（PDF）</a><div class="dlhint">点一下就能存到手机或电脑，不用注册、不用装 App</div></div>
+<h2>一、重大新闻</h2><article class="item"><h3>1. 天问二号完成小行星采样，中国成全球第三个在太空采集小行星样本的国家</h3><p>中国天问二号探测器完成小行星采样任务，使中国成为继日本、美国之后第三个在太空采集小行星样本的国家。这趟任务还将前往主带彗星，样本返回后将用于研究太阳系早期物质。</p><p class="src">来源：<a href="https://technews.tw/2026/12/12/tianwen-2-successfully-collects-asteroid-samples/">technews.tw</a></p></article><article class="item"><h3>2. 日全食联合观测：声波可能协助加热太阳风，为 50 年谜团提出解释</h3><p>科学家利用日全食期间的联合观测，发现声波可能是加热太阳风的关键机制之一。太阳风的温度远高于日面，长期没有圆满解释；这项观测为「为什么日冕这么热」的旧问题提供了新线索。</p><p class="src">来源：<a href="https://technews.tw/2026/12/12/astronomers-may-have-finally-solved-a-50-year-old-mystery-of-the-sun/">technews.tw</a></p></article><article class="item"><h3>3. 中国企业在美寻求「合法」取得辉达算力，绕道远端租用的替代方案</h3><p>在美方封堵海外资料中心远端租用后，中国企业开始在美国本土寻找合法取得辉达算力的途径。这反映管制与需求之间的拉锯：堵住一条路，市场就找下一条。</p><p class="src">来源：<a href="https://technews.tw/2026/12/11/chinese-companies-seek-legal-access-to-nvidia-computing-power-in-the-us/">technews.tw</a></p></article><article class="item"><h3>4. 东南亚资料中心建设传停摆，算力租赁模式面临重整</h3><p>受美国新规影响，东南亚部分资料中心建设进度停滞，原本以「租算力给中国客户」为商业模式的业者面临重新评估。这波管制的外溢效应，正从晶片扩散到机房与电力投资。</p><p class="src">来源：<a href="https://technews.tw/2026/12/11/southeast-asia-data-center-stopped/">technews.tw</a></p></article><article class="item"><h3>5. 英国陆军与 Anduril 签 2,700 万英镑合约，为阿帕契开发「忠诚僚机」</h3><p>英国陆军与 Anduril 签署 2,700 万英镑合约，为阿帕契直升机开发可协同作战的无人僚机。有人机搭配无人机的编队作战，正从概念验证走向采购合约。</p><p class="src">来源：<a href="https://technews.tw/2026/12/11/royal-army-and-anduril-singed-27million-gbp-contract-for-developing-loyal-wingmen-for-ah-64s/">technews.tw</a></p></article><h2>二、行业动态</h2><ul><li><strong>3D 列印</strong>：LEGO 导入 3D 列印并朝量产推进。<a href="https://technews.tw/2026/12/11/lego-3d-printing-mass-production/">technews.tw</a></li><li><strong>公共工程</strong>：日本铁路公司发表 3D 列印抗震月台，缩短工期、降低人力需求。<a href="https://technews.tw/2026/12/11/japanese-rail-company-reveals-3d-printed-earthquake-resistant-railway-platform/">technews.tw</a></li><li><strong>能源</strong>：海上太阳能进入商业化验证阶段，海事工程与耐候性是关键。<a href="https://technews.tw/2026/12/11/offshore-solar-commercialization-marine-verification/">technews.tw</a></li><li><strong>半导体</strong>：英飞凌扩大碳化矽供应，在印度投资 1.41 亿美元建厂。<a href="https://technews.tw/2026/12/11/infineon-expands-sic-supply-india-141m-factory/">technews.tw</a></li><li><strong>应用</strong>：Sunflower 推出 Gmail 应用，主打 10 美元专业版，已募资 420 万美元。<a href="https://technews.tw/2026/12/11/sunflower-launches-gmail-app-with-10-pro-plan-and-4-2m-raised/">technews.tw</a></li></ul><h2>三、你可能感兴趣的</h2><ol><li><strong>第三个采到小行星的国家</strong>：天问二号的样本，可能改写我们对太阳系早期物质的理解。<a href="https://technews.tw/2026/12/12/tianwen-2-successfully-collects-asteroid-samples/">technews.tw</a></li><li><strong>日全食是天然实验室</strong>：只有那几分钟，人类才能直视日冕、验证太阳风的加热机制。<a href="https://technews.tw/2026/12/12/astronomers-may-have-finally-solved-a-50-year-old-mystery-of-the-sun/">technews.tw</a></li><li><strong>堵一条、找一条</strong>：中国企业改用「在美合法取得算力」，说明管制永远在跟市场赛跑。<a href="https://technews.tw/2026/12/11/chinese-companies-seek-legal-access-to-nvidia-computing-power-in-the-us/">technews.tw</a></li><li><strong>机房也会被管制波及</strong>：东南亚资料中心停摆，是这波晶片管制的「二阶效应」。<a href="https://technews.tw/2026/12/11/southeast-asia-data-center-stopped/">technews.tw</a></li><li><strong>有人机带无人机</strong>：阿帕契的忠诚僚机合约，代表编队作战已进入采购阶段。<a href="https://technews.tw/2026/12/11/royal-army-and-anduril-singed-27million-gbp-contract-for-developing-loyal-wingmen-for-ah-64s/">technews.tw</a></li></ol><h2>今日看点</h2><p class="takeaway"><strong>天问二号完成采样，是中国航太今年最实在的一个里程碑；而在地球上，AI 管制的效果正从晶片扩散到机房与电力投资。</strong> 一个往太空走，一个往地下钻，两条线都在重新定义「谁掌握资源」。</p>
+<footer>DeepSeek Harness · 每日 08:30 自动生成</footer>
+</body>
+</html>
